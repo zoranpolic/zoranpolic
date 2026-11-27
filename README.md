@@ -16,7 +16,7 @@ may change.
 - [relaybaton](https://github.com/zoranpolic/relaybaton): a CLI with no third-party dependencies for
   teams that use several AI coding agents. One `AGENTS.md` generates every agent's instructions, a
   handoff log is judged by its entries rather than file timestamps, and ownership checks report when
-  one agent edits another's files. Ships a SHA-pinned GitHub Action, JSON output and Cursor support; 84 tests, 98% coverage.
+  one agent edits another's files. Ships a SHA-pinned GitHub Action, JSON output and Cursor support; 103 tests, 98% coverage.
 - [Game, Set, Code](https://github.com/Zoran-Polic/game-set-code): a browser tennis game
   and step-by-step tutorial for learning AI-assisted development, built for a volunteer
   STEM event ([play it](https://zoran-polic.github.io/game-set-code/)).
