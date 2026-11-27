@@ -20,6 +20,14 @@ may change.
 - [Game, Set, Code](https://github.com/Zoran-Polic/game-set-code): a browser tennis game
   and step-by-step tutorial for learning AI-assisted development, built for a volunteer
   STEM event ([play it](https://zoran-polic.github.io/game-set-code/)).
+- **Songbook Street**: an original animated music series made with an AI production pipeline I
+  designed: Codex and Claude Code orchestrate Suno and Runway, run automated QA, and offload renders
+  to a second machine, with a human review gate before release.
+  [Trailer](https://youtu.be/-Twqt58NuA4) ·
+  [Set It Down a Minute](https://youtu.be/YU2ozb5cZpA) ·
+  [We'll Make a Night of It](https://youtu.be/Dimo6pk7JV8) ·
+  [You Still Know the Way](https://youtu.be/UqK8Ctf8ck8) ·
+  [The Wind Has Other Plans](https://youtu.be/OuqMkqt0ano)
 - [zoranpolichmusic.com](https://zoranpolichmusic.com) and [songbookstreet.com](https://songbookstreet.com):
   static sites on GitHub Pages with custom domains and enforced HTTPS.
 
