@@ -1,9 +1,25 @@
 # Hi, I'm Zoran
 
-Software engineer with 15 years across full-stack development, Linux platforms,
-CI/CD and platform security. Lately I build tooling that lets AI coding agents
-work together safely: shared instructions, handoffs, permissions and audit trails.
+Software engineer in Raleigh, NC, with 15+ years across full-stack development,
+Linux platforms, CI/CD and platform security. By day I'm an Advisory Software
+Engineer at IBM, working on the CI/CD and DevSecOps behind IBM's AI coding
+assistants.
 
-**Interests:** platform engineering · DevSecOps · developer productivity · AI agents & MCP
+On my own time I build tooling that lets AI coding agents work together safely:
+shared instructions, handoffs between agents, and clear limits on what each one
+may change.
 
-📍 Raleigh, NC
+**Focus:** CI/CD · DevSecOps · software supply chain security · platform engineering · developer experience · AI coding agents
+
+## Public work
+
+- [Game, Set, Code](https://github.com/Zoran-Polic/game-set-code): a browser tennis game
+  and step-by-step tutorial for learning AI-assisted development, built for a volunteer
+  STEM event ([play it](https://zoran-polic.github.io/game-set-code/)).
+- [zoranpolichmusic.com](https://zoranpolichmusic.com) and [songbookstreet.com](https://songbookstreet.com):
+  static sites on GitHub Pages with custom domains and enforced HTTPS.
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/zoranpolic/)
+- Work account: [@Zoran-Polic](https://github.com/Zoran-Polic)
