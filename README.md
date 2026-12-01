@@ -1,9 +1,8 @@
 # Hi, I'm Zoran
 
-Software engineer in Raleigh, NC, with 15+ years across full-stack development,
-Linux platforms, CI/CD and platform security. By day I'm an Advisory Software
-Engineer at IBM, working on the CI/CD and DevSecOps behind IBM's AI coding
-assistants.
+Software engineer in Raleigh, NC, with 25+ years across telecom, enterprise software,
+Linux platforms, CI/CD and DevSecOps. By day I'm an Advisory Software Engineer at IBM,
+working on the CI/CD and DevSecOps behind IBM's AI coding assistants.
 
 On my own time I build tooling that lets AI coding agents work together safely:
 shared instructions, handoffs between agents, and clear limits on what each one
@@ -18,8 +17,8 @@ may change.
   handoff log is judged by its entries rather than file timestamps, and ownership checks report when
   one agent edits another's files. Ships a SHA-pinned GitHub Action, JSON output and Cursor support; 103 tests, 98% coverage.
 - [Game, Set, Code](https://github.com/Zoran-Polic/game-set-code): a browser tennis game
-  and step-by-step tutorial for learning AI-assisted development, built for a volunteer
-  STEM event ([play it](https://zoran-polic.github.io/game-set-code/)).
+  and step-by-step tutorial for learning AI-assisted development, built for an IBM volunteer
+  event ([play it](https://zoran-polic.github.io/game-set-code/)).
 - **Songbook Street**: an original animated music series made with an AI production pipeline I
   designed: Codex and Claude Code orchestrate Suno and Runway, run automated QA, and offload renders
   to a second machine, with a human review gate before release.
